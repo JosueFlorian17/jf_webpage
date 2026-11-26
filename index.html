@@ -5,12 +5,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Página de Florián</title>
-    <link rel="stylesheet" href="css\styles.css">
+    <link rel="stylesheet" href="css/styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.lineicons.com/3.0/lineicons.css">
 </head>
 
-<body>
+<body class="page-body">
 
+    <div id="header-container">
+        <header class="main-site-header">
+            <div class="header-content">
+                <a href="index.html" class="header-logo-title">
+                    <h1 style="font-size: clamp(1.1rem, 1.5vw, 1.8rem); margin: 0; color: #ffffff;">Josué Florián</h1>
+                </a>
+                <nav class="header-nav">
+                    <a href="#experiencia-laboral">Experiencia</a>
+                    <a href="#proyectos">Proyectos</a>
+                    <a href="#certificados">Certificados</a>
+                    <a href="#testimonios">Testimonios</a>
+                    <a href="contacto.html" class="header-contact-btn">Contacto</a>
+                </nav>
+            </div>
+        </header>
+    </div>
 
     <main>
         <section class="intro">
@@ -49,7 +66,7 @@
                 <li>Perteneciente al décimo superior</li>
                 <li>Representante de la facultad de Ciencias e Ingeniería en la Asamblea Universitaria</li>
                 <li>Miembro activo en la representación y promoción de la carrera de Ingeniería Informática</li>
-
+            </ul>
         </section>
 
         <section class="sobre-mi">
@@ -74,63 +91,99 @@
         </section>
 
         <section id="experiencia-laboral">
-  <h2>Experiencia Profesional</h2>
+            <h2>Experiencia Profesional</h2>
+            <div class="timeline">
+                <!-- Nov 2026 - Nov 2027: BCP -->
+                <div class="timeline__event animated fadeInUp timeline__event--type1">
+                    <div class="timeline__event__icon">
+                        <i class="lni lni-briefcase"></i>
+                        <div class="timeline__event__date">
+                            Nov 2026 - Nov 2027
+                        </div>
+                    </div>
+                    <div class="timeline__event__content">
+                        <div class="timeline__event__title">
+                            Practicante Pre Profesional | BCP
+                        </div>
+                        <div class="timeline__event__description">
+                            <p>Manejo y mantenimiento de base de datos, automatización de procesos manuales y creación de flujos de trabajo optimizados en Power Automate, Power BI y Power Apps.</p>
+                        </div>
+                    </div>
+                </div>
 
-<div class="timeline">
-  <div class="timeline__event animated fadeInUp delay-3s timeline__event--type1">
-    <div class="timeline__event__icon">
-      <i class="lni-graduation"></i>
-      <div class="timeline__event__date">
-       May 2025 - Ago 2025 
-      </div>
-    </div>
-    <div class="timeline__event__content">
-      <div class="timeline__event__title">
-        Pasantía en la Escuela de Ingeniería y Dirección de Tecnología e Innovación (UPCH)
-      </div>
-      <div class="timeline__event__description">
-        <p>Desarrollé e integré una solución de software en el sistema de la universidad que agilizó el proceso de matrícula estudiantil, mejoró la satisfacción durante el periodo de inscripción y se construyó aplicando buenas prácticas de desarrollo y documentación bajo la metodología SCRUM.</p>
-      </div>
-    </div>
-  </div>
+                <!-- Sep 2026 - Now: InnovaLab -->
+                <div class="timeline__event animated fadeInUp timeline__event--type2">
+                    <div class="timeline__event__icon">
+                        <i class="lni lni-bar-chart"></i>
+                        <div class="timeline__event__date">
+                            Sep 2026 - Now
+                        </div>
+                    </div>
+                    <div class="timeline__event__content">
+                        <div class="timeline__event__title">
+                            Analista de Datos | InnovaLab (UPCH)
+                        </div>
+                        <div class="timeline__event__description">
+                            <p>Apoyo al proyecto HARMONIZE con el desarrollo de un flujo de análisis acústico, redacción y publicación de un paper científico, y creación de un paquete de R para análisis geoespacial con drones.</p>
+                        </div>
+                    </div>
+                </div>
 
-  <div class="timeline__event animated fadeInUp delay-2s timeline__event--type2">
-    <div class="timeline__event__icon">
-      <i class="lni-code"></i>
-      <div class="timeline__event__date">
-         Ene 2025 - May 2025
-      </div>
-    </div>
-    <div class="timeline__event__content">
-      <div class="timeline__event__title">
-        Software Development Intern | Qoritalk 
-      </div>
-      <div class="timeline__event__description">
-        <p>Desarrollé una API de Text-To-Speech (TTS) en español con soporte para acentos regionales, optimizando la fluidez e entonación; la contenedoricé y publiqué en Docker Hub para garantizar su escalabilidad y portabilidad, integrando técnicas de procesamiento de lenguaje natural (PLN) y deep learning para mejorar la síntesis de voz.</p>
-      </div>
-    </div>
-  </div>
+                <!-- May 2025 - Ago 2025: Pasantía UPCH -->
+                <div class="timeline__event animated fadeInUp timeline__event--type1">
+                    <div class="timeline__event__icon">
+                        <i class="lni lni-graduation"></i>
+                        <div class="timeline__event__date">
+                            May 2025 - Ago 2025
+                        </div>
+                    </div>
+                    <div class="timeline__event__content">
+                        <div class="timeline__event__title">
+                            Pasantía en la Escuela de Ingeniería y Dirección de Tecnología e Innovación (UPCH)
+                        </div>
+                        <div class="timeline__event__description">
+                            <p>Desarrollé e integré una solución de software en el sistema de la universidad que agilizó el proceso de matrícula estudiantil, mejoró la satisfacción durante el periodo de inscripción y se construyó aplicando buenas prácticas bajo la metodología SCRUM.</p>
+                        </div>
+                    </div>
+                </div>
 
-  <div class="timeline__event animated fadeInUp delay-1s timeline__event--type3">
-    <div class="timeline__event__icon">
-      <i class="lni-briefcase"></i>
-      <div class="timeline__event__date">
-        Feb 2024 - Dic 2024
-      </div>
-    </div>
-    <div class="timeline__event__content">
-      <div class="timeline__event__title">
-        Líder de Equipo de Desarrollo (Innovalab, UPCH)
-      </div>
-      <div class="timeline__event__description">
-        <p>Lideré el desarrollo de una solución de realidad virtual para Meta Quest 2 utilizando Unity, enfocándome en experiencias interactivas escalables; investigué, adapté e implementé funciones desde repositorios de GitHub optimizando la eficiencia del código y la experiencia del usuario; diseñé modelos 3D y entornos virtuales aplicando principios de rendimiento y optimización; y gestioné el proyecto bajo metodologías ágiles (Scrum).
-        </p>
-      </div>
-    </div>
-  </div>
-</div>
+                <!-- Ene 2025 - May 2025: Qoritalk -->
+                <div class="timeline__event animated fadeInUp timeline__event--type2">
+                    <div class="timeline__event__icon">
+                        <i class="lni lni-code"></i>
+                        <div class="timeline__event__date">
+                            Ene 2025 - May 2025
+                        </div>
+                    </div>
+                    <div class="timeline__event__content">
+                        <div class="timeline__event__title">
+                            Software Development Intern | Qoritalk
+                        </div>
+                        <div class="timeline__event__description">
+                            <p>Desarrollé una API de Text-To-Speech (TTS) en español con soporte para acentos regionales; la contenedoricé y publiqué en Docker Hub para garantizar escalabilidad y portabilidad, integrando técnicas de PLN y deep learning.</p>
+                        </div>
+                    </div>
+                </div>
 
-
+                <!-- Feb 2024 - Dic 2024: Innovalab UPCH -->
+                <div class="timeline__event animated fadeInUp timeline__event--type3">
+                    <div class="timeline__event__icon">
+                        <i class="lni lni-display"></i>
+                        <div class="timeline__event__date">
+                            Feb 2024 - Dic 2024
+                        </div>
+                    </div>
+                    <div class="timeline__event__content">
+                        <div class="timeline__event__title">
+                            Líder de Equipo de Desarrollo (InnovaLab, UPCH)
+                        </div>
+                        <div class="timeline__event__description">
+                            <p>Lideré el desarrollo de una solución de realidad virtual para Meta Quest 2 utilizando Unity; investigué e implementé funciones optimizando la eficiencia y la UX; diseñé modelos 3D y gestioné el proyecto bajo metodologías ágiles (Scrum).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <section class="objetivos">
             <h2>Objetivos Profesionales</h2>
@@ -396,7 +449,7 @@
 
 
         
-        <section class="projects-section">
+        <section id="proyectos" class="projects-section">
             <h2>Proyectos</h2>
             <div class="projects-container">
                 <div class="project">
@@ -433,7 +486,7 @@
 
             </div>
         </section>
-        <section class="certificates-section">
+        <section id="certificados" class="certificates-section">
             <h2>Certificados</h2>
 
             <ul class="certificates-list">
@@ -505,13 +558,11 @@
                 </li>
 
             </ul>
-            </div>
-            </div>
         </section>
 
 
 
-        <section class="testimonials-section">
+        <section id="testimonios" class="testimonials-section">
             <h2>Testimonios</h2>
             <div class="testimonials-container">
                 <div class="testimonial">
@@ -534,7 +585,29 @@
     </main>
 
 
-    <div id="footer-container"></div>
+    <div id="footer-container">
+        <footer class="footer" style="width: 100%; list-style: none;">
+            <p>&copy; 2024 Josué Florián.</p>
+            
+            <div class="contact-section" style="list-style: none; text-decoration: none;">
+                <h2 style="font-size: clamp(1rem, 1vw, 2rem); color: white;">Contactos</h2>
+                <div class="social-links" style="list-style: none; text-decoration: none;">
+                    <a href="https://www.instagram.com/florianjosue.jpg/" target="_blank" style="text-decoration: none; border-bottom: none; display: inline-block;">
+                        <img src="images/ig.png" alt="Instagram" class="social-icon">
+                    </a>
+                    <a href="https://www.facebook.com/josue.florian.1422" target="_blank" style="text-decoration: none; border-bottom: none; display: inline-block;">
+                        <img src="images/facebook.png" alt="Facebook" class="social-icon">
+                    </a>
+                    <a href="https://x.com/Osheny1" target="_blank" style="text-decoration: none; border-bottom: none; display: inline-block;">
+                        <img src="images/twitter.png" alt="Twitter" class="social-icon">
+                    </a>
+                    <a href="https://www.linkedin.com/in/josué-florián-b2029a27a/" target="_blank" style="text-decoration: none; border-bottom: none; display: inline-block;">
+                        <img src="images/linkedin.png" alt="LinkedIn" class="social-icon">
+                    </a>
+                </div>
+            </div>
+        </footer>
+    </div>
 
 
     <script src="scripts.js"></script>

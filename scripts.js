@@ -32,7 +32,10 @@ function showProjectModal(event) {
   const modals = document.querySelectorAll('.project-modal');
   modals.forEach(modal => modal.style.display = 'none');
 
-  const projectTitle = event.target.parentElement.querySelector('h3').innerText.toLowerCase();
+  const card = event.target.closest('.project');
+  if (!card) return;
+
+  const projectTitle = card.querySelector('h3').innerText.toLowerCase();
 
   if (projectTitle.includes('tutor matemático')) {
     document.getElementById('project').style.display = 'block';
@@ -56,15 +59,18 @@ function closeProjectModalByClick(e) {
 }
 
 window.onload = function () {
-  const projectLinks = document.querySelectorAll('.custom-link');
-  projectLinks.forEach(link => {
-    link.addEventListener('click', showProjectModal);
+  const projectCards = document.querySelectorAll('.project');
+  projectCards.forEach(card => {
+    card.style.cursor = 'pointer';
+    card.addEventListener('click', showProjectModal);
   });
 
   const closeButtons = document.querySelectorAll('.close-button');
   closeButtons.forEach(button => {
-    button.addEventListener('click', () => {
-      button.closest('.project-modal').style.display = 'none';
+    button.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const modal = button.closest('.project-modal');
+      if (modal) modal.style.display = 'none';
     });
   });
 
@@ -80,17 +86,24 @@ function closeprojectModal() {
   document.getElementById("closeprojectModal").removeEventListener("click", closeModal);
 }
 
-fetch('header.html')
-  .then(response => response.text())
-  .then(data => {
-    document.getElementById('header-container').innerHTML = data;
-  });
+// Cargar header y footer si existen sus contenedores (útil si se corre bajo servidor local)
+const headerContainer = document.getElementById('header-container');
+if (headerContainer && !headerContainer.innerHTML.trim()) {
+  fetch('header.html')
+    .then(response => response.text())
+    .then(data => {
+      headerContainer.innerHTML = data;
+    }).catch(e => console.log('Fetch local header fallthrough:', e));
+}
 
-fetch('footer.html')
-  .then(response => response.text())
-  .then(data => {
-    document.getElementById('footer-container').innerHTML = data;
-  });
+const footerContainer = document.getElementById('footer-container');
+if (footerContainer && !footerContainer.innerHTML.trim()) {
+  fetch('footer.html')
+    .then(response => response.text())
+    .then(data => {
+      footerContainer.innerHTML = data;
+    }).catch(e => console.log('Fetch local footer fallthrough:', e));
+}
 
 /* --- ESTILOS PARA EL MODAL CON IMAGEN CENTRADA --- */
 const style = document.createElement('style');
